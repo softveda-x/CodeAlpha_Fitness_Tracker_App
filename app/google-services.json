@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "301671576960",
+    "project_id": "fitnesstrackerapp-22033",
+    "storage_bucket": "fitnesstrackerapp-22033.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:301671576960:android:f2449b5c57d1243985bd65",
+        "android_client_info": {
+          "package_name": "com.example.fitnesstrackerapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgvwaHLE2m9AV2GaPJx6MgFOyN185HBUE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
